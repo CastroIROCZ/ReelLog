@@ -1,6 +1,6 @@
 # ReelLog — distributed freshwater fishing diary
 
-CS 5800 Advanced Software Engineering | Final project Part 2 | Initial implementation (before refactoring)
+CS 5800 Advanced Software Engineering | Final project Part 2 | Initial implementation 
 
 ReelLog provides an interactive county fishing map, private fishing diary, public catch feed and monthly lake leaderboards. Two Spring Boot processes communicate over actual HTTP and AMQP; each owns a separate H2 database. The `contracts` module is a plain JAR containing shared message/response records, not a third service.
 
