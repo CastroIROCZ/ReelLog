@@ -1,0 +1,135 @@
+ReelLog/
+├── community-service/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/
+│   │   │   │   └── edu/
+│   │   │   │       └── cpp/
+│   │   │   │           └── reellog/
+│   │   │   │               └── community/
+│   │   │   │                   ├── BrokerConfig.java
+│   │   │   │                   ├── CatchEventConsumer.java
+│   │   │   │                   ├── CommunityApplication.java
+│   │   │   │                   ├── CommunityController.java
+│   │   │   │                   ├── CommunityPost.java
+│   │   │   │                   ├── CommunityRepository.java
+│   │   │   │                   ├── CommunityService.java
+│   │   │   │                   ├── FeedFilter.java
+│   │   │   │                   └── LeaderboardCalculator.java
+│   │   │   └── resources/
+│   │   │       └── application.properties
+│   │   └── test/
+│   │       ├── java/
+│   │       │   └── edu/
+│   │       │       └── cpp/
+│   │       │           └── reellog/
+│   │       │               └── community/
+│   │       │                   ├── CommunityAcceptanceTest.java
+│   │       │                   └── CommunityUnitTest.java
+│   │       └── resources/
+│   │           └── application.properties
+│   └── pom.xml
+├── contracts/
+│   ├── src/
+│   │   └── main/
+│   │       └── java/
+│   │           └── edu/
+│   │               └── cpp/
+│   │                   └── reellog/
+│   │                       └── contracts/
+│   │                           ├── Broker.java
+│   │                           ├── CatchEvent.java
+│   │                           ├── PublicCatch.java
+│   │                           └── Rank.java
+│   └── pom.xml
+├── docs/
+│   ├── diagrams/
+│   │   ├── architecture.puml
+│   │   ├── architecture.svg
+│   │   ├── catch-activity.puml
+│   │   ├── classes.puml
+│   │   ├── public-catch-sequence.puml
+│   │   └── use-cases.puml
+│   ├── ai-prompts.md
+│   ├── api.md
+│   ├── architecture.md
+│   ├── context.md
+│   ├── data-sources.md
+│   ├── design-patterns.md
+│   ├── file-index.md
+│   ├── limitations.md
+│   ├── refactoring-baseline.md
+│   ├── requirements.md
+│   ├── testing.md
+│   ├── use-cases.md
+│   └── verification.md
+├── fishing-service/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/
+│   │   │   │   └── edu/
+│   │   │   │       └── cpp/
+│   │   │   │           └── reellog/
+│   │   │   │               └── fishing/
+│   │   │   │                   ├── AccountRepository.java
+│   │   │   │                   ├── AccountService.java
+│   │   │   │                   ├── ApiErrors.java
+│   │   │   │                   ├── BrokerConfig.java
+│   │   │   │                   ├── CatchSubject.java
+│   │   │   │                   ├── CatchSubmission.java
+│   │   │   │                   ├── CatchValidation.java
+│   │   │   │                   ├── CdfwStockingAdapter.java
+│   │   │   │                   ├── CommunityClient.java
+│   │   │   │                   ├── DiaryEntry.java
+│   │   │   │                   ├── DiaryInput.java
+│   │   │   │                   ├── DiaryRepository.java
+│   │   │   │                   ├── DiaryService.java
+│   │   │   │                   ├── DiaryView.java
+│   │   │   │                   ├── FishingApplication.java
+│   │   │   │                   ├── FishingController.java
+│   │   │   │                   ├── FishingFacade.java
+│   │   │   │                   ├── HttpClients.java
+│   │   │   │                   ├── Lake.java
+│   │   │   │                   ├── LakeCatalog.java
+│   │   │   │                   ├── LakeInformation.java
+│   │   │   │                   ├── OutboxMessage.java
+│   │   │   │                   ├── OutboxObserver.java
+│   │   │   │                   ├── OutboxRelay.java
+│   │   │   │                   ├── OutboxRepository.java
+│   │   │   │                   ├── PageController.java
+│   │   │   │                   ├── SecurityConfig.java
+│   │   │   │                   ├── StockingInfo.java
+│   │   │   │                   ├── UserAccount.java
+│   │   │   │                   └── WeatherClient.java
+│   │   │   └── resources/
+│   │   │       ├── static/
+│   │   │       │   ├── app.js
+│   │   │       │   └── style.css
+│   │   │       ├── templates/
+│   │   │       │   ├── index.html
+│   │   │       │   ├── login.html
+│   │   │       │   └── register.html
+│   │   │       ├── application.properties
+│   │   │       └── lakes.json
+│   │   └── test/
+│   │       ├── java/
+│   │       │   └── edu/
+│   │       │       └── cpp/
+│   │       │           └── reellog/
+│   │       │               └── fishing/
+│   │       │                   ├── DiaryUnitTest.java
+│   │       │                   ├── FishingAcceptanceTest.java
+│   │       │                   ├── RegistrationAcceptanceTest.java
+│   │       │                   └── StockingAdapterTest.java
+│   │       └── resources/
+│   │           └── application.properties
+│   └── pom.xml
+├── scripts/
+│   ├── check-public-apis.ps1
+│   └── smoke-test.ps1
+├── .gitignore
+├── compose.yaml
+├── DIRECTORY_TREE.txt
+├── pom.xml
+├── README.md
+└── SOURCE_SHA256.txt

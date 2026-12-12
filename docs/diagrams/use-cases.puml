@@ -1,0 +1,31 @@
+@startuml
+left to right direction
+actor Angler
+actor "CDFW / Open-Meteo" as PublicAPI
+actor RabbitMQ
+rectangle ReelLog {
+ usecase "Sign in/out" as U1
+ usecase "Create account" as U10
+ usecase "Explore lakes / directions" as U2
+ usecase "Log or edit catch" as U3
+ usecase "Manage visibility / delete" as U4
+ usecase "View personal diary" as U5
+ usecase "Share public catch" as U6
+ usecase "View community feed" as U7
+ usecase "View monthly leaderboard" as U8
+ usecase "Retrieve external information" as U9
+}
+Angler --> U1
+Angler --> U10
+Angler --> U2
+Angler --> U3
+Angler --> U4
+Angler --> U5
+Angler --> U7
+Angler --> U8
+U2 ..> U9 : <<include>>
+U6 ..> U3 : <<extend>>
+U9 --> PublicAPI
+U6 --> RabbitMQ
+U4 --> RabbitMQ : public withdrawal
+@enduml

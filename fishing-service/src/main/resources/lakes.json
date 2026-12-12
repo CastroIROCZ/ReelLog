@@ -1,0 +1,480 @@
+[
+  {
+    "id": "puddingstone",
+    "name": "Puddingstone Reservoir",
+    "county": "Los Angeles",
+    "latitude": 34.09,
+    "longitude": -117.808,
+    "aliases": [
+      "Puddingstone Reservoir",
+      "Puddingstone Lake"
+    ],
+    "website": "https://parks.lacounty.gov/frank-g-bonelli-regional-park/",
+    "feeSource": "https://parks.lacounty.gov/fees/",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "legg",
+    "name": "Legg Lake / Whittier Narrows",
+    "county": "Los Angeles",
+    "latitude": 34.037,
+    "longitude": -118.06,
+    "aliases": [
+      "Legg Lake",
+      "Legg Lakes",
+      "Whittier Narrows",
+      "Legg Lake, North",
+      "Legg Lake, South",
+      "Legg Lake, Middle"
+    ],
+    "website": "https://parks.lacounty.gov/frequently-asked-questions/",
+    "feeSource": "https://parks.lacounty.gov/fees/",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "santa-fe",
+    "name": "Santa Fe Dam",
+    "county": "Los Angeles",
+    "latitude": 34.113,
+    "longitude": -117.952,
+    "aliases": [
+      "Santa Fe Dam",
+      "Santa Fe Reservoir",
+      "Santa Fe Dam Lake"
+    ],
+    "website": "https://parks.lacounty.gov/frequently-asked-questions/",
+    "feeSource": "https://parks.lacounty.gov/fees/",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "la-mirada",
+    "name": "La Mirada Park Lake",
+    "county": "Los Angeles",
+    "latitude": 33.908,
+    "longitude": -118.005,
+    "aliases": [
+      "La Mirada Lake",
+      "La Mirada Park Lake"
+    ],
+    "website": "https://parks.lacounty.gov/frequently-asked-questions/",
+    "feeSource": "https://parks.lacounty.gov/fees/",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "castaic",
+    "name": "Castaic Lake",
+    "county": "Los Angeles",
+    "latitude": 34.519,
+    "longitude": -118.607,
+    "aliases": [
+      "Castaic Lake",
+      "Castaic Lake, Lower",
+      "Castaic Lagoon",
+      "Castaic Lake, Upper"
+    ],
+    "website": "https://parks.lacounty.gov/frequently-asked-questions/",
+    "feeSource": "https://parks.lacounty.gov/fees/",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "alondra",
+    "name": "Alondra Park Lake",
+    "county": "Los Angeles",
+    "latitude": 33.886,
+    "longitude": -118.33,
+    "aliases": [
+      "Alondra Park Lake",
+      "Alondra Lake"
+    ],
+    "website": "https://parks.lacounty.gov/frequently-asked-questions/",
+    "feeSource": "https://parks.lacounty.gov/fees/",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "kenneth-hahn",
+    "name": "Kenneth Hahn Lake",
+    "county": "Los Angeles",
+    "latitude": 34.008,
+    "longitude": -118.365,
+    "aliases": [
+      "Kenneth Hahn Lake",
+      "Kenneth Hahn Park Lake"
+    ],
+    "website": "https://parks.lacounty.gov/frequently-asked-questions/",
+    "feeSource": "https://parks.lacounty.gov/fees/",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "apollo",
+    "name": "Apollo Park Lakes",
+    "county": "Los Angeles",
+    "latitude": 34.731,
+    "longitude": -118.213,
+    "aliases": [
+      "Apollo Park Lake",
+      "Apollo Park Lakes",
+      "Apollo Lake"
+    ],
+    "website": "https://parks.lacounty.gov/frequently-asked-questions/",
+    "feeSource": "https://parks.lacounty.gov/fees/",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "magic-johnson",
+    "name": "Earvin Magic Johnson Park Lakes",
+    "county": "Los Angeles",
+    "latitude": 33.923,
+    "longitude": -118.261,
+    "aliases": [
+      "Magic Johnson Park Lake",
+      "Earvin Magic Johnson Park Lake",
+      "Magic Johnson Lake"
+    ],
+    "website": "https://parks.lacounty.gov/frequently-asked-questions/",
+    "feeSource": "https://parks.lacounty.gov/fees/",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "cerritos",
+    "name": "Cerritos Regional Park Lake",
+    "county": "Los Angeles",
+    "latitude": 33.859,
+    "longitude": -118.056,
+    "aliases": [
+      "Cerritos Regional Park Lake",
+      "Cerritos Lake"
+    ],
+    "website": "https://parks.lacounty.gov/frequently-asked-questions/",
+    "feeSource": "https://parks.lacounty.gov/fees/",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "peck",
+    "name": "Peck Road Water Conservation Park",
+    "county": "Los Angeles",
+    "latitude": 34.103,
+    "longitude": -118.015,
+    "aliases": [
+      "Peck Road Park Lake",
+      "Peck Road Lake",
+      "Peck Road Water Conservation Park"
+    ],
+    "website": "https://parks.lacounty.gov/frequently-asked-questions/",
+    "feeSource": "https://parks.lacounty.gov/fees/",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "belvedere",
+    "name": "Belvedere Park Lake",
+    "county": "Los Angeles",
+    "latitude": 34.038,
+    "longitude": -118.16,
+    "aliases": [
+      "Belvedere Lake",
+      "Belvedere Park Lake"
+    ],
+    "website": "https://parks.lacounty.gov/frequently-asked-questions/",
+    "feeSource": "https://parks.lacounty.gov/fees/",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "laguna-niguel",
+    "name": "Laguna Niguel Regional Park Lake",
+    "county": "Orange",
+    "latitude": 33.552,
+    "longitude": -117.711,
+    "aliases": [
+      "Laguna Niguel Lake",
+      "Laguna Niguel Regional Park Lake"
+    ],
+    "website": "https://parks.oc.gov/parks-trails/laguna-niguel-regional-park",
+    "feeSource": "https://parks.oc.gov/about-us/oc-parks-fees",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "$3 weekdays / $5 weekends through Dec 2026; $5 daily from Jan 2027; special rates may apply",
+    "countyStockingWeeks": [
+      "2026-11-23",
+      "2026-12-14",
+      "2027-01-04",
+      "2027-01-11",
+      "2027-01-18",
+      "2027-02-01",
+      "2027-02-15"
+    ]
+  },
+  {
+    "id": "carbon-canyon",
+    "name": "Carbon Canyon Regional Park Lake",
+    "county": "Orange",
+    "latitude": 33.918,
+    "longitude": -117.837,
+    "aliases": [
+      "Carbon Canyon Lake",
+      "Carbon Canyon Park Lake"
+    ],
+    "website": "https://parks.oc.gov/parks-trails/carbon-canyon-regional-park",
+    "feeSource": "https://parks.oc.gov/about-us/oc-parks-fees",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "$3 weekdays / $5 weekends through Dec 2026; $5 daily from Jan 2027; special rates may apply",
+    "countyStockingWeeks": [
+      "2026-11-23",
+      "2026-12-14",
+      "2027-01-04",
+      "2027-01-11",
+      "2027-02-01"
+    ]
+  },
+  {
+    "id": "clark",
+    "name": "Ralph B. Clark Regional Park Lake",
+    "county": "Orange",
+    "latitude": 33.893,
+    "longitude": -117.987,
+    "aliases": [
+      "Clark Regional Park Lake",
+      "Ralph Clark Lake",
+      "Ralph B Clark Lake"
+    ],
+    "website": "https://parks.oc.gov/clarkpark",
+    "feeSource": "https://parks.oc.gov/about-us/oc-parks-fees",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "$3 weekdays / $5 weekends through Dec 2026; $5 daily from Jan 2027; special rates may apply",
+    "countyStockingWeeks": [
+      "2026-11-23",
+      "2026-12-14",
+      "2027-01-04",
+      "2027-01-11",
+      "2027-01-18",
+      "2027-02-01",
+      "2027-02-15"
+    ]
+  },
+  {
+    "id": "mile-square",
+    "name": "Mile Square Regional Park Lakes",
+    "county": "Orange",
+    "latitude": 33.731,
+    "longitude": -117.944,
+    "aliases": [
+      "Mile Square Park Lake",
+      "Mile Square Regional Park Lake",
+      "Mile Square Lake"
+    ],
+    "website": "https://parks.oc.gov/parks-trails/mile-square-regional-park",
+    "feeSource": "https://parks.oc.gov/about-us/oc-parks-fees",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "$3 weekdays / $5 weekends through Dec 2026; $5 daily from Jan 2027; special rates may apply",
+    "countyStockingWeeks": [
+      "2026-11-23",
+      "2026-12-14",
+      "2027-01-11",
+      "2027-01-18",
+      "2027-02-01",
+      "2027-02-15"
+    ]
+  },
+  {
+    "id": "yorba",
+    "name": "Yorba Regional Park Lakes",
+    "county": "Orange",
+    "latitude": 33.866,
+    "longitude": -117.752,
+    "aliases": [
+      "Yorba Regional Park Lake",
+      "Yorba Park Lake",
+      "Yorba Lake"
+    ],
+    "website": "https://parks.oc.gov/yorbapark",
+    "feeSource": "https://parks.oc.gov/about-us/oc-parks-fees",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "$3 weekdays / $5 weekends through Dec 2026; $5 daily from Jan 2027; special rates may apply",
+    "countyStockingWeeks": [
+      "2026-11-23",
+      "2026-12-14",
+      "2027-01-04",
+      "2027-01-11",
+      "2027-02-01",
+      "2027-02-15"
+    ]
+  },
+  {
+    "id": "tri-city",
+    "name": "Tri-City Regional Park Lake",
+    "county": "Orange",
+    "latitude": 33.904,
+    "longitude": -117.878,
+    "aliases": [
+      "Tri City Lake",
+      "Tri-City Park Lake",
+      "Tri-City Lake"
+    ],
+    "website": "https://parks.oc.gov/parks-trails/tri-city-regional-park",
+    "feeSource": "https://parks.oc.gov/about-us/oc-parks-fees",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "$3 weekdays / $5 weekends through Dec 2026; $5 daily from Jan 2027; special rates may apply",
+    "countyStockingWeeks": [
+      "2026-11-23",
+      "2027-01-18",
+      "2027-02-15"
+    ]
+  },
+  {
+    "id": "irvine-regional",
+    "name": "Irvine Regional Park Lake",
+    "county": "Orange",
+    "latitude": 33.796,
+    "longitude": -117.757,
+    "aliases": [
+      "Irvine Regional Park Lake",
+      "Irvine Park Lake"
+    ],
+    "website": "https://parks.oc.gov/parks-trails/irvine-regional-park",
+    "feeSource": "https://parks.oc.gov/about-us/oc-parks-fees",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "$3 weekdays / $5 weekends through Dec 2026; $5 daily from Jan 2027; special rates may apply",
+    "countyStockingWeeks": [
+      "2027-01-04",
+      "2027-01-11",
+      "2027-01-18",
+      "2027-02-01"
+    ]
+  },
+  {
+    "id": "craig",
+    "name": "Ted Craig Regional Park Lake",
+    "county": "Orange",
+    "latitude": 33.912,
+    "longitude": -117.894,
+    "aliases": [
+      "Craig Regional Park Lake",
+      "Craig Park Lake"
+    ],
+    "website": "https://parks.oc.gov/parks-trails/ted-craig-regional-park/park-amenities",
+    "feeSource": "https://parks.oc.gov/about-us/oc-parks-fees",
+    "fishingFee": "Unavailable — see official park information",
+    "parkingFee": "$3 weekdays / $5 weekends through Dec 2026; $5 daily from Jan 2027; special rates may apply",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "guasti",
+    "name": "Cucamonga-Guasti Regional Park Lakes",
+    "county": "San Bernardino",
+    "latitude": 34.071,
+    "longitude": -117.614,
+    "aliases": [
+      "Guasti Lake",
+      "Cucamonga Guasti Lake",
+      "Cucamonga-Guasti Park Lake"
+    ],
+    "website": "https://parks.sbcounty.gov/park-fishing/",
+    "feeSource": "https://parks.sbcounty.gov/parks-admission-prices/",
+    "fishingFee": "$15 adult daily permit; $5 ages 4–14; $20 holidays; license separate",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "prado",
+    "name": "Prado Regional Park Lake",
+    "county": "San Bernardino",
+    "latitude": 33.936,
+    "longitude": -117.638,
+    "aliases": [
+      "Prado Lake",
+      "Prado Park Lake"
+    ],
+    "website": "https://parks.sbcounty.gov/park-fishing/",
+    "feeSource": "https://parks.sbcounty.gov/parks-admission-prices/",
+    "fishingFee": "$15 adult daily permit; $5 ages 4–14; $20 holidays; license separate",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "glen-helen",
+    "name": "Glen Helen Regional Park Lakes",
+    "county": "San Bernardino",
+    "latitude": 34.201,
+    "longitude": -117.402,
+    "aliases": [
+      "Glen Helen Lake",
+      "Glen Helen Park Lake"
+    ],
+    "website": "https://parks.sbcounty.gov/park-fishing/",
+    "feeSource": "https://parks.sbcounty.gov/parks-admission-prices/",
+    "fishingFee": "$15 adult daily permit; $5 ages 4–14; $20 holidays; license separate",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "yucaipa",
+    "name": "Yucaipa Regional Park Lakes",
+    "county": "San Bernardino",
+    "latitude": 34.055,
+    "longitude": -117.037,
+    "aliases": [
+      "Yucaipa Lake",
+      "Yucaipa Regional Park Lake",
+      "Yucaipa Park Lake"
+    ],
+    "website": "https://parks.sbcounty.gov/park-fishing/",
+    "feeSource": "https://parks.sbcounty.gov/parks-admission-prices/",
+    "fishingFee": "$15 adult daily permit; $5 ages 4–14; $20 holidays; license separate",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "mojave-narrows",
+    "name": "Mojave Narrows Regional Park Lakes",
+    "county": "San Bernardino",
+    "latitude": 34.506,
+    "longitude": -117.292,
+    "aliases": [
+      "Mojave Narrows Lake",
+      "Horseshoe Lake",
+      "Pelican Lake"
+    ],
+    "website": "https://parks.sbcounty.gov/park/mojave-narrows-regional-park/",
+    "feeSource": "https://parks.sbcounty.gov/parks-admission-prices/",
+    "fishingFee": "$15 adult daily permit; $5 ages 4–14; $20 holidays; license separate",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  },
+  {
+    "id": "gregory",
+    "name": "Lake Gregory",
+    "county": "San Bernardino",
+    "latitude": 34.242,
+    "longitude": -117.272,
+    "aliases": [
+      "Lake Gregory",
+      "Gregory Lake"
+    ],
+    "website": "https://parks.sbcounty.gov/lake-gregory-regional-park/",
+    "feeSource": "https://parks.sbcounty.gov/parks-admission-prices/",
+    "fishingFee": "$15 daily fishing permit (operator); verify current rates",
+    "parkingFee": "Unavailable — see official fee schedule",
+    "countyStockingWeeks": []
+  }
+]

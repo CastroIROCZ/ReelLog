@@ -1,0 +1,45 @@
+@startuml
+actor Angler
+participant Browser
+participant FishingController as Controller
+participant FishingFacade as Facade
+participant DiaryService as Diary
+participant CatchSubmission as Template
+participant CatchSubject as Subject
+participant OutboxObserver as Observer
+database "Fishing H2" as FDB
+participant OutboxRelay as Relay
+queue RabbitMQ as MQ
+participant CatchEventConsumer as Consumer
+database "Community H2" as CDB
+participant CommunityController as Community
+Angler -> Browser : log catch
+Browser -> Controller : POST /api/diary (multipart + CSRF)
+Controller -> Facade : save
+Facade -> Diary : save(owner, input, photo)
+Diary -> Diary : validate and build
+Diary -> Template : submit
+Template -> FDB : save diary
+alt public or previously public withdrawal
+ Template -> Subject : notifyObservers(event)
+ Subject -> Observer : changed(event)
+ Observer -> FDB : save outbox JSON
+else new private
+ note right of Template : no public message
+end
+Diary --> Browser : 201 after transaction commit
+loop pending outbox rows
+ Relay -> FDB : load pending event
+ Relay -> MQ : persistent message
+ MQ --> Relay : publisher confirmation
+ Relay -> FDB : delete acknowledged row
+ MQ -> Consumer : deliver event
+ Consumer -> CDB : apply if version newer
+ Consumer --> MQ : acknowledge after commit
+end
+Browser -> Controller : GET /api/community/posts
+Controller -> Community : via Facade + CommunityClient (HTTP)
+Community -> CDB : query active projection
+Community --> Controller : public JSON
+Controller --> Browser : JSON feed
+@enduml

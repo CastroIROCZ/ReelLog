@@ -1,0 +1,86 @@
+@startuml
+skinparam classAttributeIconSize 0
+package Fishing {
+ class PageController
+ class AccountService
+ interface AccountRepository
+ class UserAccount
+ PageController --> AccountService
+ AccountService --> AccountRepository
+ AccountRepository --> UserAccount
+ class FishingController
+ class FishingFacade <<Facade>>
+ class DiaryService
+ class DiaryEntry
+ class "DiaryEntry.Builder" as Builder <<Builder>>
+ class CatchValidation
+ abstract class "CatchValidation.Handler" as Handler
+ class Required
+ class Measurements
+ class TextLimits
+ abstract class CatchSubmission <<Template Method>> {
+ +submit(entry, wasPublic)
+ #afterSave(entry, wasPublic)
+ }
+ class "CatchSubmission.Public" as PublicSubmission
+ class "CatchSubmission.Private" as PrivateSubmission
+ class CatchSubject <<Observer subject>>
+ interface CatchObserver
+ class OutboxObserver
+ class OutboxRelay
+ class OutboxRepository
+ class DiaryRepository
+ class LakeCatalog
+ class LakeInformation
+ class CdfwStockingAdapter <<Adapter>>
+ class StockingInfo
+ class WeatherClient
+ class CommunityClient
+ FishingController --> FishingFacade
+ FishingFacade --> DiaryService
+ FishingFacade --> LakeCatalog
+ FishingFacade --> LakeInformation
+ FishingFacade --> WeatherClient
+ FishingFacade --> CommunityClient
+ LakeInformation --> CdfwStockingAdapter
+ CdfwStockingAdapter ..> StockingInfo
+ DiaryService --> DiaryRepository
+ DiaryService --> Builder
+ Builder --> DiaryEntry
+ DiaryService --> CatchValidation
+ CatchValidation --> Handler
+ Handler --> Handler : next
+ Handler <|-- Required
+ Handler <|-- Measurements
+ Handler <|-- TextLimits
+ DiaryService --> CatchSubmission
+ CatchSubmission <|-- PublicSubmission
+ CatchSubmission <|-- PrivateSubmission
+ CatchSubmission --> CatchSubject
+ CatchSubject o--> "*" CatchObserver
+ CatchObserver <|.. OutboxObserver
+ OutboxObserver --> OutboxRepository
+ OutboxRelay --> OutboxRepository
+}
+package Community {
+ class CatchEventConsumer
+ class CommunityPost
+ class CommunityRepository
+ class CommunityController
+ class CommunityService
+ interface FeedFilter <<Strategy>>
+ class Recent
+ class All
+ class LeaderboardCalculator
+ CatchEventConsumer --> CommunityRepository
+ CommunityRepository --> CommunityPost
+ CommunityController --> CommunityService
+ CommunityService --> CommunityRepository
+ CommunityService --> FeedFilter
+ FeedFilter <|.. Recent
+ FeedFilter <|.. All
+ CommunityService --> LeaderboardCalculator
+}
+CommunityClient ..> CommunityController : HTTP
+OutboxRelay ..> CatchEventConsumer : RabbitMQ via CatchEvent
+@enduml

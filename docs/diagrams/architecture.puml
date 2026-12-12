@@ -1,0 +1,43 @@
+@startuml
+skinparam componentStyle rectangle
+actor Angler
+node "Browser" as Browser
+node "Fishing Service :8081" as F {
+ [FishingController / UI] as FC
+ [FishingFacade] as FF
+ [DiaryService] as DS
+ [CDFW / Weather clients] as External
+ [OutboxRelay] as Relay
+ database "Fishing H2
+Diary + outbox + photo" as FD
+ FC --> FF
+ FF --> DS
+ FF --> External
+ DS --> FD
+ Relay --> FD
+}
+node "RabbitMQ :5672" as MQ {
+ queue "reellog.community" as Q
+}
+node "Community Service :8082" as C {
+ [CatchEventConsumer] as CC
+ [CommunityController] as CR
+ [CommunityService / Rankings] as CS
+ database "Community H2
+Public projection" as CD
+ CC --> CD
+ CR --> CS
+ CS --> CD
+}
+cloud "CDFW ArcGIS" as CDFW
+cloud "Open-Meteo" as OM
+cloud "OpenStreetMap tiles" as OSM
+Angler --> Browser
+Browser --> FC : HTTP + session
+Browser --> OSM : map tiles
+External --> CDFW : HTTPS
+External --> OM : HTTPS
+FF --> CR : REST GET via CommunityClient
+Relay --> Q : AMQP publish + confirm
+Q --> CC : AMQP deliver
+@enduml

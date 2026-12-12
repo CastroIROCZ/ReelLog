@@ -1,0 +1,30 @@
+@startuml
+start
+:Authenticate and submit catch;
+:Validate required fields, measurements and text;
+if (Valid?) then (yes)
+ :Build diary entry;
+ :Save in Fishing DB transaction;
+ if (Public?) then (yes)
+  :Notify observer with public snapshot;
+  :Persist outbox event;
+ else (no)
+  if (Previously public?) then (yes)
+   :Persist withdrawal event;
+  else (no)
+   :No event;
+  endif
+ endif
+ :Commit and return diary response;
+ if (Outbox event pending?) then (yes)
+  :Relay to RabbitMQ; retry on failure;
+  :Consumer checks event version;
+  :Update public projection;
+ else (no)
+  :Private entry remains in Fishing DB;
+ endif
+else (no)
+ :Return validation error;
+endif
+stop
+@enduml
